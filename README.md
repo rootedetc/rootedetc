@@ -1,18 +1,23 @@
-# marko
+<div align="center">
 
-<sub>rootedetc · building, slowly.</sub>
+### marko
+<sub>rootedetc</sub>
 
-### PSA NAC
+<br />
 
-Exploring what's possible with Peugeot / PSA infotainment.
+**psa nac**
 
-- **[NAC Emulator](https://github.com/rootedetc/psa-nac-emulation)** — run the head unit on your desktop
-- **[Nactopus](https://github.com/rootedetc/Nactopus)** — homebrew store and tweak manager
-- **[DOOM on NAC](https://github.com/rootedetc/doom-psa-nac)** — because it runs DOOM
-- **[Croatian Radio Logos](https://github.com/rootedetc/psa-nac-croatian-radio-logos)** — local stations, on the dashboard
+<a href="https://github.com/rootedetc/psa-nac-emulation">nac emulator</a> · <a href="https://github.com/rootedetc/Nactopus">nactopus</a><br />
+<a href="https://github.com/rootedetc/doom-psa-nac">doom on nac</a> · <a href="https://github.com/rootedetc/psa-nac-croatian-radio-logos">croatian radio logos</a>
 
-### More projects
+<br />
 
-- **[MINtv](https://github.com/rootedetc/MINtv)** — an Android TV client for MAXtv
-- **[APKUpdater TV](https://github.com/rootedetc/apkupdater)** — APK updates, rebuilt for the couch
-- **[Studomaticno](https://github.com/rootedetc/studomaticno)** — student portal as a PWA
+**other projects**
+
+<a href="https://github.com/rootedetc/MINtv">mintv</a> · <a href="https://github.com/rootedetc/apkupdater">apkupdater tv</a> · <a href="https://github.com/rootedetc/studomaticno">studomaticno</a>
+
+<br />
+
+<sub>building, slowly.</sub>
+
+</div>
