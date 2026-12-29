@@ -1,69 +1,18 @@
-<div align="center">
+# marko
 
-<br />
+<sub>rootedetc · building, slowly.</sub>
 
-```
-marko
-────────
-rootedetc
-```
+### PSA NAC
 
-<br />
+Exploring what's possible with Peugeot / PSA infotainment.
 
-<sub>PSA NAC · infotainment experiments</sub>
+- **[NAC Emulator](https://github.com/rootedetc/psa-nac-emulation)** — run the head unit on your desktop
+- **[Nactopus](https://github.com/rootedetc/Nactopus)** — homebrew store and tweak manager
+- **[DOOM on NAC](https://github.com/rootedetc/doom-psa-nac)** — because it runs DOOM
+- **[Croatian Radio Logos](https://github.com/rootedetc/psa-nac-croatian-radio-logos)** — local stations, on the dashboard
 
-<br /><br />
+### More projects
 
-<p>
-  <a href="https://github.com/rootedetc/psa-nac-emulation">nac emulator</a><br />
-  <sub>the head unit, on your desktop</sub>
-</p>
-
-<p>
-  <a href="https://github.com/rootedetc/Nactopus">nactopus</a><br />
-  <sub>homebrew store &amp; tweak manager</sub>
-</p>
-
-<p>
-  <a href="https://github.com/rootedetc/doom-psa-nac">doom on nac</a><br />
-  <sub>because it runs doom</sub>
-</p>
-
-<p>
-  <a href="https://github.com/rootedetc/psa-nac-croatian-radio-logos">croatian radio logos</a><br />
-  <sub>a little more local on the dashboard</sub>
-</p>
-
-<br />
-
-<sub>more projects</sub>
-
-<br /><br />
-
-<p>
-  <a href="https://github.com/rootedetc/MINtv">mintv</a><br />
-  <sub>android tv client for maxtv</sub>
-</p>
-
-<p>
-  <a href="https://github.com/rootedetc/apkupdater">apkupdater tv</a><br />
-  <sub>apk updater, rebuilt for the couch</sub>
-</p>
-
-<p>
-  <a href="https://github.com/rootedetc/studomaticno">studomaticno</a><br />
-  <sub>student portal, as a pwa</sub>
-</p>
-
-<p>
-  <a href="https://github.com/rootedetc/Zoe">zoe</a><br />
-  <sub>personal lifeos dashboard · archived</sub>
-</p>
-
-<br />
-
-<sub>building, slowly.</sub>
-
-<br /><br />
-
-</div>
+- **[MINtv](https://github.com/rootedetc/MINtv)** — an Android TV client for MAXtv
+- **[APKUpdater TV](https://github.com/rootedetc/apkupdater)** — APK updates, rebuilt for the couch
+- **[Studomaticno](https://github.com/rootedetc/studomaticno)** — student portal as a PWA
